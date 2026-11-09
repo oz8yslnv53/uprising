@@ -1,10 +1,10 @@
 {
-  "catalog_commit": "3566b09b8a18352dc5177fe82e3fe05aa0dd45a0",
+  "catalog_commit": "ce68f893278e5fef23d1fd4d4f12fcec05618f36",
   "catalog_path": "notes/catalog-functions.csv",
-  "private_function_rows": 31175,
-  "private_unique_function_addresses": 31175,
+  "private_function_rows": 31178,
+  "private_unique_function_addresses": 31178,
   "public_function_total": 24890,
   "score_profile": "score_armcc41_nintendo",
   "source": "private kiu-c catalog",
-  "unmapped_private_functions": 6298
+  "unmapped_private_functions": 6301
 }
