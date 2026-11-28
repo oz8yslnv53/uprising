@@ -2047,7 +2047,7 @@ address	name	unit	match_score
 00522080	WideFormatter_FormatFloat_00522080	src/unknown	10.0
 00522084	NnOs_ARM_SpinWaitCpuCycles_00522084	unknown	-
 00522418	WideFormatter_EmitNarrowConversion_00522418	src/unknown	88.9
-0052243c	WideFormatter_FormatChar_0052243C	src/unknown	39.1
+0052243c	WideFormatter_FormatChar_0052243C	src/unknown	62.0
 00522458	WideFormatter_FormatString_00522458	src/unknown	80.0
 00522488	WideFormatter_FormatWideChar_00522488	src/unknown	62.0
 005224a4	WideFormatter_FormatWideString_005224A4	src/unknown	80.0
@@ -2097,6 +2097,7 @@ address	name	unit	match_score
 0057ff00	StatusLink_FinalizeLinkedResource	src/combat	65.9
 005839c8	FUN_005839C8	src/unknown	38.4
 00583e18	ResourceState_SetNestedFlag0Core_00583E18	src/resource	66.7
+00584394	Difficulty_ClampBossRate_00584394	src/combat	27.4
 00584628	StatusVariantDispatchTree_00584628	src/combat	10.2
 00584644	StatusVariantRecordClearLinked_00584644	src/combat	100.0
 00584658	StatusVariantRecordMutate_00584658	src/combat	47.0
@@ -2115,6 +2116,8 @@ address	name	unit	match_score
 005b2658	RegistryClass_UnlinkRecord_005B2658	src/runtime	41.0
 005b8c4c	StatusComponent_BuildRuntimeMaskBody_005B8C4C	src/combat	67.2
 005b8da0	StDamageStop::Destructor_005B8DA0	src/runtime	33.1
+005be300	NwGfx_ParticleCollection_GetMemorySizeInternal_005BE300	src/sdk	48.1
+005be5c4	NwGfx_ParticleCollection_GetDeviceMemorySizeInternal_005BE5C4	src/sdk	68.4
 005bfa94	FUN_005bfa94	unknown	-
 005bfb70	CleanWorkEffectEnd_DestroyRegistry_005BFB70	src/psl	22.9
 005c3cd8	Record_ClearWord_005C3CD8	src/runtime	100.0
@@ -2332,6 +2335,7 @@ address	name	unit	match_score
 00673dcc	CoordinatorParam_Release_00673DCC	src/runtime	48.0
 00673de0	CoordinatorParam_DispatchSlot4_00673DE0	src/actor_param	100.0
 00673dec	DemoChangerParam_Release_00673DEC	src/runtime	48.0
+00673f10	ActorParam_RegisterEnemyCommonParam_00673F10	unknown	-
 00678820	ActorParamMenuBasicBgParam_ReleaseEntry_00678820	src/actor_param	60.0
 0067a224	MenuSelFileParam_Construct_0067A224	src/actor_param	54.0
 0067a354	MenuSelFileParam_Release_0067A354	src/actor_param	39.2
@@ -2519,7 +2523,9 @@ address	name	unit	match_score
 006dc944	FlashParamTree_Visit_006DC944	src/params	18.4
 006de900	SceneEvent_UpdateFlags_006DE900	src/scene	65.5
 006dea50	SceneSetting_ApplyDeferredState_006DEA50	src/scene	87.3
+006e039c	RestartPoint_StoreState_006E039C	src/anime_command	88.3
 006e35c0	FUN_006e35c0	unknown	-
+006e5578	BossSequence_AdvanceRouteByte_006E5578	src/anime_command	65.1
 006e83c0	StatusMask_ApplyRequested_006E83C0	unknown	-
 006e8b54	SceneSetting_ServiceDestroy_006E8B54	src/scene	33.8
 006e8b64	SceneSetting_ServiceUpdateThunk_006E8B64	src/scene	70.0
@@ -2586,7 +2592,7 @@ address	name	unit	match_score
 00713324	ResourcePath_BuildEzbPath_00713324	src/resource	86.9
 007133b8	ResourceItem_BuildMode5_007133B8	src/unknown	92.5
 00713408	ResourceObject_Subobject_00713408	src/resource	92.5
-00713458	FUN_00713458	src/resource	86.9
+00713458	StageBinary_FormatPath_00713458	src/resource	86.1
 00713504	FUN_00713504	src/resource	47.5
 007135d4	ResourceMode_GetCurrentKey_007135D4	src/resource	62.2
 00713660	ResourceOwner_InitializeRecord_00713660	src/unknown	40.5
@@ -2629,6 +2635,7 @@ address	name	unit	match_score
 00717ff8	ResourceEvent_InvokePayloadSlot14_00717FF8	src/resource	100.0
 0071824c	ResourceCallbackTemplate_Destroy_0071824C	src/runtime	35.0
 00718a4c	GrindRailWork_Release_00718A4C	src/runtime	33.3
+0071a848	PlacementRecord_SetBit0_0071A848	src/anime_command	76.7
 0071aa6c	MatchingStage_Slot7_0071AA6C	src/runtime	100.0
 0071ab64	MatchingStage_Release_0071AB64	src/runtime	40.0
 0071bc6c	MenuAlterSort_LazyClass_0071BC6C	src/actor_param	38.6
@@ -2643,6 +2650,9 @@ address	name	unit	match_score
 0071f130	MenuWpnRefine_LazyClass_0071F130	src/actor_param	33.5
 0071f1dc	MenuWpnRefine_Release_0071F1DC	src/runtime	76.4
 0071f420	MiracleParameterCommon_Register_0071F420	src/params	53.9
+00720a00	OnChangeFrame_GetRegistryRecord_00720A00	src/menu	35.8
+00720a88	OnChangeFrame_Destroy_00720A88	src/menu	29.2
+00720ac0	OnChangeFrame_UnlinkMessage_00720AC0	src/menu	48.9
 00720b94	ActorTaskPreBounding_Destroy_00720B94	src/actor	29.2
 00720cc0	ActorTaskPreBounding_UnlinkMessage_00720CC0	src/actor	48.9
 007210a4	ResourceRecord_FinalizeCategory10_007210A4	src/runtime	66.6
@@ -3266,7 +3276,7 @@ address	name	unit	match_score
 00914eec	ResourceLoadBundleZarc_Destroy_00914EEC	src/resource	90.0
 00915d28	Engine_SingletonSharedBodyBody_00915D28	src/runtime	0.0
 00915fb4	Engine_SingletonSharedBody_00915FB4	src/runtime	88.0
-00916794	AnimationResource_SelectTransition_00916794	src/animation	44.0
+00916794	AnimationResource_SelectTransition_00916794	src/animation	43.9
 00916a74	AnimationResource_NotifyProfile_00916A74	src/animation	100.0
 00916f2c	ResourceLoadBundle_CreateFromFile_00916F2C	src/resource	59.6
 00917640	ParameterNode_RelinkInstance_00917640	src/params	100.0
@@ -3605,6 +3615,7 @@ address	name	unit	match_score
 00a4b4a0	AnonymousStateMessage_GetCloneFactory_00A4B4A0	src/runtime	46.8
 00a4b560	AnonymousStateMessage_Release_00A4B560	src/runtime	30.0
 00a4be3c	StItemUse::Destructor_00A4BE3C	src/runtime	33.1
+00a51e7c	RestartSnapshot_Commit_00A51E7C	src/anime_command	88.0
 00a52098	RegistrationSingleton_DeletingDestroy_00A52098	src/runtime	83.8
 00a520a8	RegistrationSingleton_ComponentUpdateThunk_00A520A8	src/runtime	70.0
 00a5237c	RegistrationSingleton_PostUpdateThunk_00A5237C	src/runtime	70.0
@@ -4072,6 +4083,10 @@ address	name	unit	match_score
 00aa8bcc	MenuWpnRefine_Create_00AA8BCC	src/runtime	63.7
 00aa8e24	MenuWpnRefine_GetList_00AA8E24	src/runtime	65.1
 00aa8e6c	MenuWpnRefine_Factory_00AA8E6C	src/runtime	60.5
+00aa8f20	OnChangeFrame_Allocate_00AA8F20	src/menu	53.9
+00aa9038	OnChangeFrame_Clone_00AA9038	src/menu	60.1
+00aa91d0	OnChangeFrame_GetProvider_00AA91D0	src/menu	66.9
+00aa9290	OnChangeFrame_RegistryFactory_00AA9290	src/menu	99.0
 00aa93b0	ActorTaskPreBounding_Clone_00AA93B0	src/actor	29.9
 00aa9540	ActorTaskPreBounding_GetProvider_00AA9540	src/actor	70.2
 00aa9600	ActorTaskPreBounding_RegistryFactory_00AA9600	src/actor	31.1
@@ -4109,6 +4124,7 @@ address	name	unit	match_score
 00ab2ee8	FlashScreen_Clone_00AB2EE8	src/runtime	69.2
 00ab3004	FlashScreen_GetList_00AB3004	src/runtime	77.3
 00ab3088	FlashScreen_Slot9_00AB3088	src/runtime	100.0
+00ab7b1c	ClearSection_Execute_00AB7B1C	src/anime_command	90.8
 00ab7be4	AnimeCommandDarknessFade_Create_00AB7BE4	src/anime_command	-
 00ab7d7c	AnimeCommandDarknessFade_GetList_00AB7D7C	src/anime_command	77.3
 00ab9684	FUN_00ab9684	unknown	-
@@ -4117,6 +4133,7 @@ address	name	unit	match_score
 00ab996c	FUN_00ab996c	unknown	-
 00aba144	AnimeCommandShootMiracle_Create_00ABA144	src/anime_command	-
 00aba328	AnimeCommandShootMiracle_GetList_00ABA328	src/anime_command	77.3
+00abbd90	BossDiffParam_Execute_00ABBD90	src/anime_command	91.7
 00abd140	AnimeCommandCameraQuakeEx_Create_00ABD140	src/anime_command	-
 00abd34c	AnimeCommandCameraQuakeEx_GetList_00ABD34C	src/anime_command	77.3
 00ac0460	FUN_00ac0460	unknown	-
@@ -4162,6 +4179,7 @@ address	name	unit	match_score
 00aca11c	SetDefaultColor_Clone_00ACA11C	src/runtime	70.9
 00aca248	SetDefaultColor_GetList_00ACA248	src/runtime	77.3
 00aca2cc	SetDefaultColor_Slot9_00ACA2CC	src/runtime	100.0
+00aca59c	SetRestartPoint_Execute_00ACA59C	src/anime_command	97.7
 00acfddc	DemoVisibleChange_Create_00ACFDDC	src/runtime	59.2
 00acff70	DemoVisibleChange_GetList_00ACFF70	src/runtime	77.3
 00acfff4	ResourceEvent_ApplyChannels_00ACFFF4	src/runtime	25.0
@@ -4330,6 +4348,7 @@ address	name	unit	match_score
 00b00b18	StSpecialAttack::Clone_00B00B18	src/runtime	24.6
 00b00ee0	ResourceObjectLifecycle_GetTypeRecord_00B00EE0	src/actor	73.9
 00b00f28	WorkCacheHolder_InstallClassData_00B00F28	src/actor	99.0
+00b02c88	StageNotRestarted_Test_00B02C88	src/anime_command	99.4
 00b0c788	AnimNameListWork_Create_00B0C788	src/runtime	48.8
 00b0c7f0	AnimNameListWork_Clone_00B0C7F0	src/runtime	58.4
 00b0c964	AnimNameListWork_GetList_00B0C964	src/runtime	76.4
@@ -4766,11 +4785,13 @@ address	name	unit	match_score
 00b3bdd4	ResourceSupport_GetType_00B3BDD4	src/scene	66.7
 00b3bdfc	AnimationMatClrInner_HasChannel_00B3BDFC	src/animation	73.9
 00b3be20	AnimationMatClrInner_GetType_00B3BE20	src/animation	66.7
+00b3bf58	NwGfx_ParticleModel_GetRuntimeTypeInfo_00B3BF58	src/sdk	66.7
 00b3c09c	NwGfxSkeletalModel::GetRuntimeTypeInfo	src/scene	100.0
 00b3c0a8	NwGfxTransformNode::GetRuntimeTypeInfo	src/scene	100.0
 00b3c114	NwGfxTransformNode::TrackbackWorldMatrix	src/scene	100.0
 00b3c11c	NwGfxTransformNode::TrackbackLocalTransform	src/scene	100.0
 00b3c124	NwGfxTransformNode::TrackbackWorldTransform	src/scene	100.0
+00b3c148	NwGfx_ParticleEmitter_GetRuntimeTypeInfo_00B3C148	src/sdk	66.7
 00b3cad8	AnimBlender_GetType_00B3CAD8	src/animation	100.0
 00b3e2e8	SceneRenderTransformSet::GetTransforms() const	src/scene	100.0
 00b3e2f0	AnimationInner_GetType_00B3E2F0	src/animation	66.7
